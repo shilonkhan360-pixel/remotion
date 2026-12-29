@@ -1,0 +1,14 @@
+{
+  "families": {
+    "lucide": {"package":"lucide-static@1.96.0","source":"https://www.npmjs.com/package/lucide-static/v/1.96.0","license":"ISC and MIT (Feather derivatives)","notice":"licenses/lucide.txt"},
+    "phosphor": {"package":"@phosphor-icons/core@2.1.1","source":"https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1","license":"MIT","notice":"licenses/phosphor.txt"},
+    "heroicons": {"package":"heroicons v2.2.0","source":"https://github.com/tailwindlabs/heroicons/tree/v2.2.0/optimized/24/solid","license":"MIT","notice":"licenses/heroicons.txt"}
+  },
+  "pairings": {
+    "editorial": ["playfairdisplay","manrope"],
+    "hook": ["anton","inter"],
+    "explainer": ["lora","robotocondensed"],
+    "product": ["spacegrotesk","dmsans"],
+    "bengali": ["notoserifbengali","notosansbengali"]
+  }
+}
