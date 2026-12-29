@@ -1,0 +1,18 @@
+{
+	"name": "motion-studio-pro-02",
+	"private": true,
+	"scripts": {
+		"studio": "remotion studio pro02/index.tsx --public-dir=assets/public",
+		"check": "node pro02/test.mjs",
+		"preview": "node pro02/render.cjs"
+	},
+	"dependencies": {
+		"@remotion/bundler": "4.0.551",
+		"@remotion/cli": "4.0.551",
+		"@remotion/renderer": "4.0.551",
+		"react": "19.3.1",
+		"react-dom": "19.3.1",
+		"remotion": "4.0.551",
+		"zod": "4.6.7"
+	}
+}

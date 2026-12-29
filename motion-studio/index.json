@@ -8,5 +8,13 @@
 			"topic": "Caption collisions, browser fallback and silent H.264 baseline",
 			"feedback": "revision-requested"
 		}
+	],
+	"collections": [
+		{
+			"name": "PRO Collection 02",
+			"manifest": "pro02/manifest.json",
+			"entry": "pro02/index.tsx",
+			"review": "Preview reviewed. Eight templates approved for integration. Audience performance untested."
+		}
 	]
 }

@@ -1,0 +1,104 @@
+[
+	{
+		"id": "HardCut",
+		"tags": ["Swiss", "kinetic", "type"],
+		"use": "Campaign hook",
+		"frames": [60, 54, 66],
+		"accent": "#c6ff00",
+		"brand": "FORM",
+		"lines": ["CUT", "THE", "NOISE"],
+		"detail": ["Less clutter.", "One idea.", "Make it count."],
+		"fonts": ["anton", "manrope"]
+	},
+	{
+		"id": "Postcard",
+		"tags": ["editorial", "paper", "travel"],
+		"use": "Travel magazine cover story",
+		"frames": [120, 105, 120],
+		"accent": "#ed542f",
+		"brand": "FOLIO",
+		"lines": ["Riviera", "Slow days", "Afterglow"],
+		"detail": [
+			"A summer on the coast",
+			"Take the long way down.",
+			"Stay for the last light."
+		],
+		"fonts": ["bodonimoda", "manrope"]
+	},
+	{
+		"id": "Prism",
+		"tags": ["AI", "neon", "parallax"],
+		"use": "Conceptual AI feature reveal",
+		"frames": [90, 90, 105],
+		"accent": "#55ffda",
+		"brand": "LUMEN",
+		"lines": ["Noise", "Pattern", "Signal"],
+		"detail": [
+			"Start with scattered ideas.",
+			"Ask AI to find themes.",
+			"Choose what matters."
+		],
+		"fonts": ["spacegrotesk", "lora"]
+	},
+	{
+		"id": "Divide",
+		"tags": ["comparison", "before", "after"],
+		"use": "Organizing workflow comparison",
+		"frames": [90, 96, 90],
+		"accent": "#baffd6",
+		"brand": "SORT",
+		"lines": ["Scattered", "Sort it", "Ready"],
+		"detail": ["Six loose tasks.", "Group by status.", "One clear plan."],
+		"fonts": ["leaguespartan", "manrope"]
+	},
+	{
+		"id": "NineLives",
+		"tags": ["comic", "cat", "cutout"],
+		"use": "Character-led micro story",
+		"frames": [84, 72, 96],
+		"accent": "#ffd540",
+		"brand": "ZAP",
+		"lines": ["UH-OH!", "LEAP!", "GOT IT!"],
+		"detail": ["The last cookie…", "One giant jump.", "Snack secured."],
+		"fonts": ["barlowcondensed", "manrope"]
+	},
+	{
+		"id": "Meridian",
+		"tags": ["luxury", "watch", "launch"],
+		"use": "Timepiece detail and reveal",
+		"frames": [120, 105, 120],
+		"accent": "#e7c591",
+		"brand": "ORIEL",
+		"lines": ["Time", "Precision", "Nocturne"],
+		"detail": [
+			"A study in light",
+			"Every minute counts",
+			"The midnight edition"
+		],
+		"fonts": ["cormorantgaramond", "manrope"]
+	},
+	{
+		"id": "SnapEdit",
+		"tags": ["SaaS", "cursor", "interface"],
+		"use": "Audio editor feature demo",
+		"frames": [93, 84, 96],
+		"accent": "#6841eb",
+		"brand": "SPLICE LAB",
+		"lines": ["Dead air?", "Trim gap", "Seamless."],
+		"detail": ["Select the pause.", "Close the space.", "Play it back."],
+		"fonts": ["inter", "manrope"]
+	},
+	{
+		"id": "InFigures",
+		"tags": ["data", "growth", "report"],
+		"use": "Activity trend story",
+		"frames": [96, 108, 96],
+		"accent": "#ee4326",
+		"brand": "INDEX",
+		"lines": ["The start", "The climb", "Change"],
+		"detail": ["Visits in January", "Visits by month", "Since January"],
+		"values": [120, 172, 157, 231, 286, 360],
+		"source": "Illustrative data · Jan–Jun",
+		"fonts": ["anton", "manrope"]
+	}
+]
