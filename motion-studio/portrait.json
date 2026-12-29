@@ -1,0 +1,23 @@
+{
+	"approvedPreferences": {
+		"main": "Manrope",
+		"caption": "Lora",
+		"captionStyle": "Sentence case, full timed phrases on stable lower-middle baselines, restrained italic color accents",
+		"direction": "Vibrant polished illustration, generous mobile margins, clear hierarchy",
+		"avoid": ["bouncing", "caption pills", "floating word-by-word subtitles"]
+	},
+	"proposedDefaults": {
+		"width": 1080,
+		"height": 1920,
+		"fps": 30,
+		"mainFamily": "Manrope Variable",
+		"captionFamily": "Lora Variable",
+		"captionSize": 59,
+		"captionWeight": 500,
+		"baselines": [1398, 1480],
+		"captionInsets": {"left": 90, "right": 120, "bottom": 320},
+		"ink": "#151530",
+		"text": "#fff4da",
+		"accent": "#84f7c1"
+	}
+}

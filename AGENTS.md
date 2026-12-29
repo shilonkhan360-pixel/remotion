@@ -47,3 +47,8 @@ From `packages/example`:
 - `bunx remotion compositions` — list available compositions.
 - `bunx remotion render <comp-id> --output ../../out/video.mp4` — render a video.
 - `bunx remotion still <comp-id> --output ../../out/still.png` — render a still image.
+
+## Motion Studio production only
+
+- Start each Motion Studio task by checking the branch, working tree and relevant composition. Read `motion-studio/index.json`, the linked preset and relevant lessons, then follow `.agents/skills/motion-studio/SKILL.md`. Preserve user edits and distinguish approved preferences from proposals and pending feedback.
+- Finish by recording verified techniques, failures and fixes, measured benchmarks, style decisions and explicit feedback in one concise dated lesson. Mark untested fields. Update the index, test any reuse before promotion and run `node motion-studio/check.mjs`. Keep changes local unless directed otherwise.
