@@ -1,0 +1,528 @@
+{
+  "sources": [
+    {
+      "repo": "degueba/onda",
+      "sha": "3c814051269597b31fee1603bef7ccfb93d091b6",
+      "readme": "https://github.com/degueba/onda/blob/3c814051269597b31fee1603bef7ccfb93d091b6/README.md",
+      "license": "MIT",
+      "notice": "licenses/onda.txt",
+      "licenseUrl": "https://github.com/degueba/onda/blob/3c814051269597b31fee1603bef7ccfb93d091b6/LICENSE"
+    },
+    {
+      "repo": "Zekennn/tween",
+      "sha": "bacbb044c4606ee5033f10503e377b7751ec84fa",
+      "readme": "https://github.com/Zekennn/tween/blob/bacbb044c4606ee5033f10503e377b7751ec84fa/README.md",
+      "license": "MIT",
+      "notice": "licenses/tween.txt",
+      "licenseUrl": "https://github.com/Zekennn/tween/blob/bacbb044c4606ee5033f10503e377b7751ec84fa/LICENSE"
+    },
+    {
+      "repo": "neutral-Stage/remotion-captioneer",
+      "sha": "e86e7381cc186eafe30101f3af50cc077d296d92",
+      "readme": "https://github.com/neutral-Stage/remotion-captioneer/blob/e86e7381cc186eafe30101f3af50cc077d296d92/README.md",
+      "license": "MIT",
+      "notice": "licenses/remotion-captioneer.txt",
+      "licenseUrl": "https://github.com/neutral-Stage/remotion-captioneer/blob/e86e7381cc186eafe30101f3af50cc077d296d92/LICENSE"
+    },
+    {
+      "repo": "amjadiqbal/rankreel",
+      "sha": "bacf69420e891dfafd211b63cd766b903022f33c",
+      "readme": "https://github.com/amjadiqbal/rankreel/blob/bacf69420e891dfafd211b63cd766b903022f33c/README.md",
+      "license": "MIT",
+      "notice": "licenses/rankreel.txt",
+      "licenseUrl": "https://github.com/amjadiqbal/rankreel/blob/bacf69420e891dfafd211b63cd766b903022f33c/LICENSE"
+    },
+    {
+      "repo": "developk/remotion-quote-shorts",
+      "sha": "44b94effa578c0097b6ca4b282b93e188dce327a",
+      "readme": "https://github.com/developk/remotion-quote-shorts/blob/44b94effa578c0097b6ca4b282b93e188dce327a/README.md",
+      "license": "MIT",
+      "notice": "licenses/remotion-quote-shorts.txt",
+      "licenseUrl": "https://github.com/developk/remotion-quote-shorts/blob/44b94effa578c0097b6ca4b282b93e188dce327a/LICENSE"
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "sha": "be559f988bb6f46134d199ba865d2df65f42a708",
+      "readme": "https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/README.md",
+      "license": "MIT",
+      "notice": "licenses/explainer-video.txt",
+      "licenseUrl": "https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/LICENSE"
+    },
+    {
+      "repo": "Omar-Hosny1/vox-documentary-studio",
+      "sha": "f7e3080c22ac39fa4e1944420e9bdc806736a3b6",
+      "readme": "https://github.com/Omar-Hosny1/vox-documentary-studio/blob/f7e3080c22ac39fa4e1944420e9bdc806736a3b6/README.md",
+      "license": "MIT",
+      "notice": "licenses/vox-documentary-studio.txt",
+      "licenseUrl": "https://github.com/Omar-Hosny1/vox-documentary-studio/blob/f7e3080c22ac39fa4e1944420e9bdc806736a3b6/LICENSE"
+    },
+    {
+      "repo": "Marwanenoudouar10/motion-explainer",
+      "sha": "b0ec17d4aab89ff1a812d64af6e4025d5670c0d1",
+      "readme": "https://github.com/Marwanenoudouar10/motion-explainer/blob/b0ec17d4aab89ff1a812d64af6e4025d5670c0d1/README.md",
+      "license": "MIT",
+      "notice": "licenses/motion-explainer.txt",
+      "licenseUrl": "https://github.com/Marwanenoudouar10/motion-explainer/blob/b0ec17d4aab89ff1a812d64af6e4025d5670c0d1/LICENSE"
+    },
+    {
+      "repo": "GoodHand-Off/narrated-video-kit",
+      "sha": "fbea8e9a77648c0ebd9a0e825d4190f5c8530644",
+      "readme": "https://github.com/GoodHand-Off/narrated-video-kit/blob/fbea8e9a77648c0ebd9a0e825d4190f5c8530644/README.md",
+      "license": "Apache-2.0",
+      "notice": "licenses/narrated-video-kit.txt",
+      "licenseUrl": "https://github.com/GoodHand-Off/narrated-video-kit/blob/fbea8e9a77648c0ebd9a0e825d4190f5c8530644/LICENSE",
+      "additionalNotice": "licenses/NOTICE"
+    }
+  ],
+  "components": [
+    {
+      "name": "MaskTitle",
+      "role": "Hard inset reveal",
+      "source": "degueba/onda",
+      "sha": "3c814051269597b31fee1603bef7ccfb93d091b6",
+      "path": "registry/components/mask-reveal/MaskReveal.tsx",
+      "link": "https://github.com/degueba/onda/blob/3c814051269597b31fee1603bef7ccfb93d091b6/registry/components/mask-reveal/MaskReveal.tsx",
+      "local": "layout.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "HarborFile",
+        "DepthStudy",
+        "BriefDesk"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Bento",
+      "role": "Staggered grid spans",
+      "source": "degueba/onda",
+      "sha": "3c814051269597b31fee1603bef7ccfb93d091b6",
+      "path": "registry/components/bento-grid/BentoGrid.tsx",
+      "link": "https://github.com/degueba/onda/blob/3c814051269597b31fee1603bef7ccfb93d091b6/registry/components/bento-grid/BentoGrid.tsx",
+      "local": "layout.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "BriefDesk"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ShareRing",
+      "role": "Animated proportional stroke",
+      "source": "degueba/onda",
+      "sha": "3c814051269597b31fee1603bef7ccfb93d091b6",
+      "path": "registry/components/pie-reveal/PieReveal.tsx",
+      "link": "https://github.com/degueba/onda/blob/3c814051269597b31fee1603bef7ccfb93d091b6/registry/components/pie-reveal/PieReveal.tsx",
+      "local": "layout.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "BriefDesk"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ValueBars",
+      "role": "Staggered bars with focus",
+      "source": "Zekennn/tween",
+      "sha": "bacbb044c4606ee5033f10503e377b7751ec84fa",
+      "path": "skills/tween/templates/BarChart.tsx",
+      "link": "https://github.com/Zekennn/tween/blob/bacbb044c4606ee5033f10503e377b7751ec84fa/skills/tween/templates/BarChart.tsx",
+      "local": "layout.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "SeedLedger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "RollNumber",
+      "role": "Masked digit reels",
+      "source": "Zekennn/tween",
+      "sha": "bacbb044c4606ee5033f10503e377b7751ec84fa",
+      "path": "skills/tween/templates/EditorialStats.tsx",
+      "link": "https://github.com/Zekennn/tween/blob/bacbb044c4606ee5033f10503e377b7751ec84fa/skills/tween/templates/EditorialStats.tsx",
+      "local": "layout.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "SeedLedger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "DrawAxis",
+      "role": "Axis line animation",
+      "source": "Zekennn/tween",
+      "sha": "bacbb044c4606ee5033f10503e377b7751ec84fa",
+      "path": "skills/tween/templates/BarChart.tsx",
+      "link": "https://github.com/Zekennn/tween/blob/bacbb044c4606ee5033f10503e377b7751ec84fa/skills/tween/templates/BarChart.tsx",
+      "local": "layout.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "SeedLedger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "MarkerPhrase",
+      "role": "Timed marker background",
+      "source": "neutral-Stage/remotion-captioneer",
+      "sha": "e86e7381cc186eafe30101f3af50cc077d296d92",
+      "path": "src/components/Highlighter.tsx",
+      "link": "https://github.com/neutral-Stage/remotion-captioneer/blob/e86e7381cc186eafe30101f3af50cc077d296d92/src/components/Highlighter.tsx",
+      "local": "captions.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "HarborFile",
+        "SeedLedger",
+        "BriefDesk"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "InkPhrase",
+      "role": "Progressive two-color fill",
+      "source": "neutral-Stage/remotion-captioneer",
+      "sha": "e86e7381cc186eafe30101f3af50cc077d296d92",
+      "path": "src/components/Karaoke.tsx",
+      "link": "https://github.com/neutral-Stage/remotion-captioneer/blob/e86e7381cc186eafe30101f3af50cc077d296d92/src/components/Karaoke.tsx",
+      "local": "captions.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "DepthStudy",
+        "EditOrder",
+        "NightPress"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "rankSchedule",
+      "role": "Clip frame offsets and active index",
+      "source": "amjadiqbal/rankreel",
+      "sha": "bacf69420e891dfafd211b63cd766b903022f33c",
+      "path": "remotion/clip-timing.ts",
+      "link": "https://github.com/amjadiqbal/rankreel/blob/bacf69420e891dfafd211b63cd766b903022f33c/remotion/clip-timing.ts",
+      "local": "ranking.tsx",
+      "dependencies": "JavaScript",
+      "aspect": "timing only",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "EditOrder"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "rankEntry",
+      "role": "Clamped slide entrance",
+      "source": "amjadiqbal/rankreel",
+      "sha": "bacf69420e891dfafd211b63cd766b903022f33c",
+      "path": "remotion/entrance-style.ts",
+      "link": "https://github.com/amjadiqbal/rankreel/blob/bacf69420e891dfafd211b63cd766b903022f33c/remotion/entrance-style.ts",
+      "local": "ranking.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "timing only",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "EditOrder"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Countdown",
+      "role": "Progressive ranking list",
+      "source": "amjadiqbal/rankreel",
+      "sha": "bacf69420e891dfafd211b63cd766b903022f33c",
+      "path": "remotion/RankingList.tsx",
+      "link": "https://github.com/amjadiqbal/rankreel/blob/bacf69420e891dfafd211b63cd766b903022f33c/remotion/RankingList.tsx",
+      "local": "ranking.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "EditOrder"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Embers",
+      "role": "Seeded drift and flicker",
+      "source": "developk/remotion-quote-shorts",
+      "sha": "44b94effa578c0097b6ca4b282b93e188dce327a",
+      "path": "src/components/AnimatedBackground.tsx",
+      "link": "https://github.com/developk/remotion-quote-shorts/blob/44b94effa578c0097b6ca4b282b93e188dce327a/src/components/AnimatedBackground.tsx",
+      "local": "cinema.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "NightPress"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "DriftField",
+      "role": "Moving radial gradient",
+      "source": "developk/remotion-quote-shorts",
+      "sha": "44b94effa578c0097b6ca4b282b93e188dce327a",
+      "path": "src/components/AnimatedBackground.tsx",
+      "link": "https://github.com/developk/remotion-quote-shorts/blob/44b94effa578c0097b6ca4b282b93e188dce327a/src/components/AnimatedBackground.tsx",
+      "local": "cinema.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "DepthStudy",
+        "NightPress"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "QuotePush",
+      "role": "Slow push with delayed attribution",
+      "source": "developk/remotion-quote-shorts",
+      "sha": "44b94effa578c0097b6ca4b282b93e188dce327a",
+      "path": "src/templates/QuoteVideo.tsx",
+      "link": "https://github.com/developk/remotion-quote-shorts/blob/44b94effa578c0097b6ca4b282b93e188dce327a/src/templates/QuoteVideo.tsx",
+      "local": "cinema.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "NightPress"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "FocusCamera",
+      "role": "Beat camera and impact falloff",
+      "source": "doorlessai/explainer-video",
+      "sha": "be559f988bb6f46134d199ba865d2df65f42a708",
+      "path": "core/runtime/cinema-fx.js",
+      "link": "https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/core/runtime/cinema-fx.js",
+      "local": "cinema.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "DepthStudy"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "CanvasDust",
+      "role": "Depth-weighted drifting bokeh",
+      "source": "doorlessai/explainer-video",
+      "sha": "be559f988bb6f46134d199ba865d2df65f42a708",
+      "path": "core/runtime/cinema-fx.js",
+      "link": "https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/core/runtime/cinema-fx.js",
+      "local": "cinema.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "DepthStudy"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "SketchHalo",
+      "role": "Overshooting drawn ellipse",
+      "source": "doorlessai/explainer-video",
+      "sha": "be559f988bb6f46134d199ba865d2df65f42a708",
+      "path": "core/runtime/sketch-fx.js",
+      "link": "https://github.com/doorlessai/explainer-video/blob/be559f988bb6f46134d199ba865d2df65f42a708/core/runtime/sketch-fx.js",
+      "local": "cinema.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "BriefDesk"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "BoardCamera",
+      "role": "Interpolated evidence board camera",
+      "source": "Omar-Hosny1/vox-documentary-studio",
+      "sha": "f7e3080c22ac39fa4e1944420e9bdc806736a3b6",
+      "path": "src/components/vox/EvidenceCorkboard.tsx",
+      "link": "https://github.com/Omar-Hosny1/vox-documentary-studio/blob/f7e3080c22ac39fa4e1944420e9bdc806736a3b6/src/components/vox/EvidenceCorkboard.tsx",
+      "local": "archive.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "HarborFile"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "PaperFilm",
+      "role": "Stepped grain and vignette",
+      "source": "Omar-Hosny1/vox-documentary-studio",
+      "sha": "f7e3080c22ac39fa4e1944420e9bdc806736a3b6",
+      "path": "src/components/vox/FilmPaperOverlay.tsx",
+      "link": "https://github.com/Omar-Hosny1/vox-documentary-studio/blob/f7e3080c22ac39fa4e1944420e9bdc806736a3b6/src/components/vox/FilmPaperOverlay.tsx",
+      "local": "archive.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "HarborFile"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "PencilArrow",
+      "role": "Two-stage shaft and head",
+      "source": "Omar-Hosny1/vox-documentary-studio",
+      "sha": "f7e3080c22ac39fa4e1944420e9bdc806736a3b6",
+      "path": "src/components/vox/HandDrawnAnnotation.tsx",
+      "link": "https://github.com/Omar-Hosny1/vox-documentary-studio/blob/f7e3080c22ac39fa4e1944420e9bdc806736a3b6/src/components/vox/HandDrawnAnnotation.tsx",
+      "local": "archive.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "BriefDesk"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "Route",
+      "role": "Timed route stroke",
+      "source": "Omar-Hosny1/vox-documentary-studio",
+      "sha": "f7e3080c22ac39fa4e1944420e9bdc806736a3b6",
+      "path": "src/components/vox/VoxMapCanvas.tsx",
+      "link": "https://github.com/Omar-Hosny1/vox-documentary-studio/blob/f7e3080c22ac39fa4e1944420e9bdc806736a3b6/src/components/vox/VoxMapCanvas.tsx",
+      "local": "archive.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "HarborFile"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "countKeys",
+      "role": "Clamped chapter count",
+      "source": "Marwanenoudouar10/motion-explainer",
+      "sha": "b0ec17d4aab89ff1a812d64af6e4025d5670c0d1",
+      "path": "assets/template/src/film/lib/counter.ts",
+      "link": "https://github.com/Marwanenoudouar10/motion-explainer/blob/b0ec17d4aab89ff1a812d64af6e4025d5670c0d1/assets/template/src/film/lib/counter.ts",
+      "local": "scale.tsx",
+      "dependencies": "Remotion",
+      "aspect": "timing only",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "SeedLedger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "SeedSpiral",
+      "role": "Golden angle size law",
+      "source": "Marwanenoudouar10/motion-explainer",
+      "sha": "b0ec17d4aab89ff1a812d64af6e4025d5670c0d1",
+      "path": "assets/template/src/film/chapters/C02/spiral.ts",
+      "link": "https://github.com/Marwanenoudouar10/motion-explainer/blob/b0ec17d4aab89ff1a812d64af6e4025d5670c0d1/assets/template/src/film/chapters/C02/spiral.ts",
+      "local": "scale.tsx",
+      "dependencies": "React, Remotion and local base.tsx",
+      "aspect": "9:16",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "SeedLedger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "envelope",
+      "role": "Local frame envelope adapted to opacity",
+      "source": "Marwanenoudouar10/motion-explainer",
+      "sha": "b0ec17d4aab89ff1a812d64af6e4025d5670c0d1",
+      "path": "assets/template/src/film/lib/envelope.ts",
+      "link": "https://github.com/Marwanenoudouar10/motion-explainer/blob/b0ec17d4aab89ff1a812d64af6e4025d5670c0d1/assets/template/src/film/lib/envelope.ts",
+      "local": "scale.tsx",
+      "dependencies": "Remotion",
+      "aspect": "timing only",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "SeedLedger"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "place",
+      "role": "Phrase to frame placement",
+      "source": "GoodHand-Off/narrated-video-kit",
+      "sha": "fbea8e9a77648c0ebd9a0e825d4190f5c8530644",
+      "path": "src/captions.ts",
+      "link": "https://github.com/GoodHand-Off/narrated-video-kit/blob/fbea8e9a77648c0ebd9a0e825d4190f5c8530644/src/captions.ts",
+      "local": "timing.mjs",
+      "dependencies": "JavaScript",
+      "aspect": "timing only",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "HarborFile",
+        "DepthStudy",
+        "SeedLedger",
+        "EditOrder",
+        "NightPress",
+        "BriefDesk"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "cue",
+      "role": "Normalized word cue index",
+      "source": "GoodHand-Off/narrated-video-kit",
+      "sha": "fbea8e9a77648c0ebd9a0e825d4190f5c8530644",
+      "path": "src/timeline.ts",
+      "link": "https://github.com/GoodHand-Off/narrated-video-kit/blob/fbea8e9a77648c0ebd9a0e825d4190f5c8530644/src/timeline.ts",
+      "local": "timing.mjs",
+      "dependencies": "JavaScript",
+      "aspect": "timing only",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "BriefDesk"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "chunks",
+      "role": "Punctuation-aware grouping",
+      "source": "GoodHand-Off/narrated-video-kit",
+      "sha": "fbea8e9a77648c0ebd9a0e825d4190f5c8530644",
+      "path": "src/captions.ts",
+      "link": "https://github.com/GoodHand-Off/narrated-video-kit/blob/fbea8e9a77648c0ebd9a0e825d4190f5c8530644/src/captions.ts",
+      "local": "timing.mjs",
+      "dependencies": "JavaScript",
+      "aspect": "timing only",
+      "status": "installed adaptation · rendered in demo",
+      "testedIn": [
+        "HarborFile",
+        "DepthStudy",
+        "SeedLedger",
+        "EditOrder",
+        "NightPress",
+        "BriefDesk"
+      ],
+      "license": "Apache-2.0"
+    }
+  ]
+}

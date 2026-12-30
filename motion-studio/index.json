@@ -7,6 +7,11 @@
 			"file": "lessons/2026-12-29-portrait.md",
 			"topic": "Caption collisions, browser fallback and silent H.264 baseline",
 			"feedback": "revision-requested"
+		},
+		{
+			"file": "lessons/2026-12-30-documentary.md",
+			"topic": "Frame-locked phrases, offline graphics and documentary QA",
+			"feedback": "pending"
 		}
 	],
 	"collections": [
@@ -15,6 +20,13 @@
 			"manifest": "pro02/manifest.json",
 			"entry": "pro02/index.tsx",
 			"review": "Preview reviewed. Eight templates approved for integration. Audience performance untested."
+		},
+		{
+			"name": "Explainer & Documentary",
+			"manifest": "documentary/manifest.json",
+			"entry": "documentary/index.tsx",
+			"provenance": "documentary/provenance.json",
+			"review": "Six rendered demonstrations. Creative review pending."
 		}
 	]
 }

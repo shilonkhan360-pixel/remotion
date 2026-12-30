@@ -1,0 +1,73 @@
+[
+	{
+		"id": "HarborFile",
+		"tags": ["archive", "map", "investigation"],
+		"accent": "#ffcb48",
+		"titles": ["THE GAP", "THE ROUTE", "THE CLUE"],
+		"phrases": [
+			"Two logs disagree.",
+			"Follow the harbor route.",
+			"Check the time stamps."
+		],
+		"fonts": ["manrope", "anton", "lora", "barlowcondensed"]
+	},
+	{
+		"id": "DepthStudy",
+		"tags": ["3D", "projection", "science"],
+		"accent": "#5bffdf",
+		"titles": ["A flat screen", "Turn the ring", "Depth appears"],
+		"phrases": [
+			"One ring of points.",
+			"Watch the near edge.",
+			"Closer points look larger."
+		],
+		"fonts": ["spacegrotesk", "lora"]
+	},
+	{
+		"id": "SeedLedger",
+		"tags": ["data", "scale", "comparisons"],
+		"accent": "#57b986",
+		"titles": ["Four seeds", "A larger plot", "Four plots"],
+		"phrases": [
+			"Start with plot A.",
+			"Compare it with plot D.",
+			"Which holds the most?"
+		],
+		"values": [4, 16, 32, 64],
+		"fonts": ["manrope", "anton", "lora"]
+	},
+	{
+		"id": "EditOrder",
+		"tags": ["ranking", "countdown", "workflow"],
+		"accent": "#dafa4d",
+		"titles": ["CUT", "REVEAL", "PAY OFF"],
+		"phrases": ["Drop the warmup.", "Show the change.", "Answer the question."],
+		"items": ["Cut filler", "Reveal the turn", "Deliver the result"],
+		"fonts": ["manrope", "anton", "lora"]
+	},
+	{
+		"id": "NightPress",
+		"tags": ["cinematic", "quote", "parallax"],
+		"accent": "#ffce84",
+		"titles": [
+			"Light fades.|Look closer.",
+			"The hills|lose detail.",
+			"The outline|remains."
+		],
+		"credit": "FIELD NOTES",
+		"phrases": ["Dusk arrives.", "Colors soften.", "The ridge still stands."],
+		"fonts": ["playfairdisplay", "manrope", "lora"]
+	},
+	{
+		"id": "BriefDesk",
+		"tags": ["UI", "bento", "process"],
+		"accent": "#b7fa77",
+		"titles": ["Too many ideas", "Narrow the list", "Build the brief"],
+		"phrases": [
+			"Gather your notes.",
+			"Keep six ideas.",
+			"Choose three points."
+		],
+		"fonts": ["spacegrotesk", "manrope", "lora"]
+	}
+]
